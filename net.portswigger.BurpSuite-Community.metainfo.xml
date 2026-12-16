@@ -27,8 +27,11 @@
     <category>Development</category>
   </categories>
   <releases>
-    <release version="2026.12.2" date="2026-12-11">
+    <release version="2026.12.4" date="2026-12-16">
       <description></description>
+    </release>
+    <release version="2026.12.2" date="2026-12-11">
+      <description/>
     </release>
     <release version="2026.11.3" date="2026-11-25">
       <description/>
