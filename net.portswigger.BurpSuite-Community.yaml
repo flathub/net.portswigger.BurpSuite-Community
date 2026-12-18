@@ -52,9 +52,9 @@ modules:
 
       - type: extra-data
         filename: burpsuite.jar
-        url: https://portswigger.net/burp/releases/download?product=desktop&version=2026.12.2&type=Jar
-        sha256: b9b60c914c5610086a450caeb46c641f2b3cb0c9fc14567522d32725bcffe6b1
-        size: 837116726
+        url: https://portswigger.net/burp/releases/download?product=desktop&version=2026.12.4&type=Jar
+        sha256: 52c8562165b23322092c1e670966a342f430e8131eec811bf90cd70530dac87c
+        size: 837335212
         x-checker-data:
           type: html
           url: https://portswigger.net/burp/downloads
